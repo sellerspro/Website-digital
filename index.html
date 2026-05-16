@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Store - Penyedia Layanan Tools AI & Akun Premium</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header / Navbar -->
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <i class="fas fa-robot"></i>
+                <span>Digital<span class="highlight">Store</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#products">Produk</a></li>
+                <li><a href="#cara-order">Cara Order</a></li>
+                <li><a href="#pembayaran">Pembayaran</a></li>
+                <li><a href="#kontak">Kontak</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Penyedia Layanan <span class="highlight">Tools AI</span> & Akun Premium</h1>
+            <p>Dapatkan akses ke berbagai tools AI dan akun premium dengan harga terjangkau. Proses cepat, aman, dan terpercaya!</p>
+            <div class="hero-buttons">
+                <a href="#products" class="btn btn-primary">Lihat Produk</a>
+                <a href="#cara-order" class="btn btn-secondary">Cara Order</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <span class="stat-number">500+</span>
+                    <span class="stat-label">Produk Terjual</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">100%</span>
+                    <span class="stat-label">Garansi</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-number">24/7</span>
+                    <span class="stat-label">Support</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products">
+        <div class="container">
+            <div class="section-header">
+                <h2>Produk & Layanan Kami</h2>
+                <p>Pilih produk digital yang kamu butuhkan</p>
+            </div>
+
+            <div class="product-grid">
+                <!-- Grok AI -->
+                <div class="product-card">
+                    <div class="product-badge">Best Seller</div>
+                    <div class="product-icon">
+                        <i class="fas fa-brain"></i>
+                    </div>
+                    <h3>Grok AI</h3>
+                    <p class="product-desc">Akses premium Grok AI dari xAI. Fitur lengkap untuk kebutuhan AI Anda.</p>
+                    <div class="product-details">
+                        <div class="price">
+                            <span class="price-label">Harga:</span>
+                            <span class="price-value">Rp 50.000</span>
+                            <span class="price-period">/bulan</span>
+                        </div>
+                        <div class="stock">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Stok: <strong>15</strong> tersedia</span>
+                        </div>
+                    </div>
+                    <button class="btn-order" onclick="orderProduct('Grok AI', 50000)">
+                        <i class="fas fa-shopping-cart"></i> Order Sekarang
+                    </button>
+                </div>
+
+                <!-- CapCut Pro -->
+                <div class="product-card">
+                    <div class="product-badge hot">Hot</div>
+                    <div class="product-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>CapCut Pro</h3>
+                    <p class="product-desc">Akun CapCut Pro untuk editing video profesional tanpa watermark.</p>
+                    <div class="product-details">
+                        <div class="price">
+                            <span class="price-label">Harga:</span>
+                            <span class="price-value">Rp 35.000</span>
+                            <span class="price-period">/bulan</span>
+                        </div>
+                        <div class="stock">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Stok: <strong>22</strong> tersedia</span>
+                        </div>
+                    </div>
+                    <button class="btn-order" onclick="orderProduct('CapCut Pro', 35000)">
+                        <i class="fas fa-shopping-cart"></i> Order Sekarang
+                    </button>
+                </div>
+
+                <!-- Canva Pro -->
+                <div class="product-card">
+                    <div class="product-badge popular">Popular</div>
+                    <div class="product-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Canva Pro</h3>
+                    <p class="product-desc">Akses Canva Pro dengan semua fitur premium, template, dan asset tanpa batas.</p>
+                    <div class="product-details">
+                        <div class="price">
+                            <span class="price-label">Harga:</span>
+                            <span class="price-value">Rp 25.000</span>
+                            <span class="price-period">/bulan</span>
+                        </div>
+                        <div class="stock">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Stok: <strong>30</strong> tersedia</span>
+                        </div>
+                    </div>
+                    <button class="btn-order" onclick="orderProduct('Canva Pro', 25000)">
+                        <i class="fas fa-shopping-cart"></i> Order Sekarang
+                    </button>
+                </div>
+
+                <!-- Gmail -->
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <h3>Akun Gmail</h3>
+                    <p class="product-desc">Akun Gmail fresh, siap pakai untuk berbagai keperluan bisnis dan personal.</p>
+                    <div class="product-details">
+                        <div class="price">
+                            <span class="price-label">Harga:</span>
+                            <span class="price-value">Rp 5.000</span>
+                            <span class="price-period">/akun</span>
+                        </div>
+                        <div class="stock">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Stok: <strong>100</strong> tersedia</span>
+                        </div>
+                    </div>
+                    <button class="btn-order" onclick="orderProduct('Akun Gmail', 5000)">
+                        <i class="fas fa-shopping-cart"></i> Order Sekarang
+                    </button>
+                </div>
+
+                <!-- Facebook -->
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fab fa-facebook"></i>
+                    </div>
+                    <h3>Akun Facebook</h3>
+                    <p class="product-desc">Akun Facebook aged, profil lengkap, siap untuk berbagai keperluan.</p>
+                    <div class="product-details">
+                        <div class="price">
+                            <span class="price-label">Harga:</span>
+                            <span class="price-value">Rp 15.000</span>
+                            <span class="price-period">/akun</span>
+                        </div>
+                        <div class="stock">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Stok: <strong>45</strong> tersedia</span>
+                        </div>
+                    </div>
+                    <button class="btn-order" onclick="orderProduct('Akun Facebook', 15000)">
+                        <i class="fas fa-shopping-cart"></i> Order Sekarang
+                    </button>
+                </div>
+
+                <!-- Facebook Pro -->
+                <div class="product-card">
+                    <div class="product-badge">Premium</div>
+                    <div class="product-icon">
+                        <i class="fab fa-facebook-f"></i>
+                    </div>
+                    <h3>Facebook Pro</h3>
+                    <p class="product-desc">Akun Facebook Pro Mode Profesional aktif, cocok untuk monetisasi konten.</p>
+                    <div class="product-details">
+                        <div class="price">
+                            <span class="price-label">Harga:</span>
+                            <span class="price-value">Rp 75.000</span>
+                            <span class="price-period">/akun</span>
+                        </div>
+                        <div class="stock">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Stok: <strong>8</strong> tersedia</span>
+                        </div>
+                    </div>
+                    <button class="btn-order" onclick="orderProduct('Facebook Pro', 75000)">
+                        <i class="fas fa-shopping-cart"></i> Order Sekarang
+                    </button>
+                </div>
+
+                <!-- Facebook Fanpage -->
+                <div class="product-card">
+                    <div class="product-icon">
+                        <i class="fas fa-flag"></i>
+                    </div>
+                    <h3>Facebook Fanpage</h3>
+                    <p class="product-desc">Fanpage Facebook dengan followers, siap untuk bisnis dan branding.</p>
+                    <div class="product-details">
+                        <div class="price">
+                            <span class="price-label">Harga:</span>
+                            <span class="price-value">Rp 45.000</span>
+                            <span class="price-period">/fanpage</span>
+                        </div>
+                        <div class="stock">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Stok: <strong>12</strong> tersedia</span>
+                        </div>
+                    </div>
+                    <button class="btn-order" onclick="orderProduct('Facebook Fanpage', 45000)">
+                        <i class="fas fa-shopping-cart"></i> Order Sekarang
+                    </button>
+                </div>
+
+                <!-- YouTube -->
+                <div class="product-card">
+                    <div class="product-badge hot">Hot</div>
+                    <div class="product-icon">
+                        <i class="fab fa-youtube"></i>
+                    </div>
+                    <h3>Akun YouTube</h3>
+                    <p class="product-desc">Channel YouTube monetize aktif, siap upload dan menghasilkan pendapatan.</p>
+                    <div class="product-details">
+                        <div class="price">
+                            <span class="price-label">Harga:</span>
+                            <span class="price-value">Rp 150.000</span>
+                            <span class="price-period">/channel</span>
+                        </div>
+                        <div class="stock">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Stok: <strong>5</strong> tersedia</span>
+                        </div>
+                    </div>
+                    <button class="btn-order" onclick="orderProduct('Akun YouTube', 150000)">
+                        <i class="fas fa-shopping-cart"></i> Order Sekarang
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cara Order Section -->
+    <section id="cara-order" class="cara-order">
+        <div class="container">
+            <div class="section-header">
+                <h2>Cara Order</h2>
+                <p>Ikuti langkah mudah berikut untuk melakukan pemesanan</p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">1</div>
+                    <div class="step-icon"><i class="fas fa-search"></i></div>
+                    <h3>Pilih Produk</h3>
+                    <p>Pilih produk atau layanan yang kamu butuhkan dari daftar produk di atas.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">2</div>
+                    <div class="step-icon"><i class="fas fa-shopping-cart"></i></div>
+                    <h3>Klik Order</h3>
+                    <p>Klik tombol "Order Sekarang" pada produk yang dipilih.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">3</div>
+                    <div class="step-icon"><i class="fas fa-qrcode"></i></div>
+                    <h3>Bayar via QRIS</h3>
+                    <p>Scan kode QRIS yang muncul dan lakukan pembayaran.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">4</div>
+                    <div class="step-icon"><i class="fas fa-paper-plane"></i></div>
+                    <h3>Konfirmasi</h3>
+                    <p>Kirim bukti pembayaran ke WhatsApp kami untuk konfirmasi.</p>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">5</div>
+                    <div class="step-icon"><i class="fas fa-check-double"></i></div>
+                    <h3>Terima Produk</h3>
+                    <p>Produk akan dikirim dalam 1-24 jam setelah pembayaran dikonfirmasi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pembayaran Section -->
+    <section id="pembayaran" class="pembayaran">
+        <div class="container">
+            <div class="section-header">
+                <h2>Pembayaran via QRIS</h2>
+                <p>Scan kode QRIS di bawah ini untuk melakukan pembayaran</p>
+            </div>
+
+            <div class="payment-content">
+                <div class="qris-card">
+                    <div class="qris-placeholder">
+                        <i class="fas fa-qrcode"></i>
+                        <p>QRIS Code</p>
+                        <span class="qris-name">Digital Store</span>
+                    </div>
+                    <div class="qris-info">
+                        <p><i class="fas fa-info-circle"></i> Scan menggunakan aplikasi e-wallet atau mobile banking</p>
+                        <div class="supported-payments">
+                            <span>GoPay</span>
+                            <span>OVO</span>
+                            <span>DANA</span>
+                            <span>ShopeePay</span>
+                            <span>LinkAja</span>
+                            <span>BCA Mobile</span>
+                            <span>BRI Mobile</span>
+                            <span>Mandiri</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="payment-notes">
+                    <h3><i class="fas fa-exclamation-triangle"></i> Catatan Penting</h3>
+                    <ul>
+                        <li>Pastikan nominal transfer sesuai dengan harga produk</li>
+                        <li>Simpan bukti pembayaran (screenshot)</li>
+                        <li>Kirim bukti pembayaran ke WhatsApp: <strong>0812-3456-7890</strong></li>
+                        <li>Produk akan dikirim dalam 1-24 jam setelah konfirmasi</li>
+                        <li>Garansi penuh jika produk tidak sesuai deskripsi</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Kontak Section -->
+    <section id="kontak" class="kontak">
+        <div class="container">
+            <div class="section-header">
+                <h2>Hubungi Kami</h2>
+                <p>Ada pertanyaan? Jangan ragu untuk menghubungi kami</p>
+            </div>
+
+            <div class="contact-grid">
+                <a href="https://wa.me/6281234567890" class="contact-card" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    <h3>WhatsApp</h3>
+                    <p>0812-3456-7890</p>
+                </a>
+                <a href="https://t.me/digitalstore" class="contact-card" target="_blank">
+                    <i class="fab fa-telegram"></i>
+                    <h3>Telegram</h3>
+                    <p>@digitalstore</p>
+                </a>
+                <a href="https://instagram.com/digitalstore" class="contact-card" target="_blank">
+                    <i class="fab fa-instagram"></i>
+                    <h3>Instagram</h3>
+                    <p>@digitalstore</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <i class="fas fa-robot"></i>
+                        <span>Digital<span class="highlight">Store</span></span>
+                    </div>
+                    <p>Penyedia layanan tools AI dan akun premium terpercaya sejak 2023.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <a href="#home">Beranda</a>
+                    <a href="#products">Produk</a>
+                    <a href="#cara-order">Cara Order</a>
+                    <a href="#pembayaran">Pembayaran</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Produk</h4>
+                    <a href="#">Grok AI</a>
+                    <a href="#">CapCut Pro</a>
+                    <a href="#">Canva Pro</a>
+                    <a href="#">Akun Premium</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 DigitalStore. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Order Modal -->
+    <div id="orderModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closeModal()">&times;</span>
+            <h2><i class="fas fa-shopping-cart"></i> Form Order</h2>
+            <div class="modal-body">
+                <div class="order-summary">
+                    <p>Produk: <strong id="modalProduct"></strong></p>
+                    <p>Harga: <strong id="modalPrice"></strong></p>
+                </div>
+                <form id="orderForm" onsubmit="submitOrder(event)">
+                    <div class="form-group">
+                        <label for="nama">Nama Lengkap</label>
+                        <input type="text" id="nama" placeholder="Masukkan nama lengkap" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="whatsapp">Nomor WhatsApp</label>
+                        <input type="tel" id="whatsapp" placeholder="08xxxxxxxxxx" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" placeholder="email@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="jumlah">Jumlah</label>
+                        <input type="number" id="jumlah" value="1" min="1" max="10" required>
+                    </div>
+                    <button type="submit" class="btn-submit">
+                        <i class="fas fa-paper-plane"></i> Lanjut ke Pembayaran
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Payment Modal -->
+    <div id="paymentModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal" onclick="closePaymentModal()">&times;</span>
+            <h2><i class="fas fa-qrcode"></i> Pembayaran QRIS</h2>
+            <div class="modal-body payment-modal-body">
+                <div class="payment-summary">
+                    <p>Total Pembayaran:</p>
+                    <h3 id="totalPayment"></h3>
+                </div>
+                <div class="qris-display">
+                    <div class="qris-placeholder large">
+                        <i class="fas fa-qrcode"></i>
+                        <p>Scan QRIS</p>
+                    </div>
+                </div>
+                <div class="payment-instructions">
+                    <p><i class="fas fa-info-circle"></i> Setelah pembayaran, kirim bukti transfer ke WhatsApp:</p>
+                    <a href="https://wa.me/6281234567890" class="btn-wa" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Kirim Bukti Pembayaran
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
